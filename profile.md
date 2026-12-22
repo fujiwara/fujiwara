@@ -27,6 +27,8 @@ Fujiwara Shunichiro
 
 ![icon svg](fujiwara-icon4x.svg)
 
+[透明版 SVG](fujiwara-icon4x-transparent.svg)
+
 ![](portrait-yapc2025.jpg)
 
 © Japan Perl Association / Licensed under [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/)
